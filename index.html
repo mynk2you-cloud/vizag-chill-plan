@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vizag Boys Beer & Chill Plan • 27 Dec – 1 Jan</title>
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;background:#020617;color:#f1f5f9;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.45;padding-bottom:48px}
+  a{color:inherit;text-decoration:none}
+  .header{position:sticky;top:0;z-index:30;background:rgba(15,23,42,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(245,158,11,.28)}
+  .wrap{max-width:980px;margin:0 auto;padding:12px 14px}
+  .hrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .iconbox{width:36px;height:36px;border-radius:10px;background:rgba(245,158,11,.18);border:1px solid rgba(245,158,11,.4);display:flex;align-items:center;justify-content:center;font-size:18px}
+  h1{margin:0;font-size:15px;font-weight:800;color:#fff}
+  .sub{margin:0;font-size:11px;color:#fcd34d}
+  .btn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:10px;padding:7px 12px;font-size:12px;font-weight:700;cursor:pointer;color:#fff}
+  .btn-wa{background:#059669}.btn-wa:hover{background:#10b981}
+  .btn-map{background:#2563eb}.btn-map:hover{background:#3b82f6}
+  .btn-tel{background:#047857}.btn-tel:hover{background:#059669}
+  main{max-width:980px;margin:0 auto;padding:16px 14px;display:flex;flex-direction:column;gap:18px}
+  .alert{border:1px solid rgba(245,158,11,.35);background:rgba(69,26,3,.4);border-radius:16px;padding:13px;font-size:12px}
+  .alert h2{margin:0 0 6px;font-size:13px;color:#fcd34d}
+  .sec-title{margin:0 0 10px;font-size:15px;font-weight:800;color:#fff}
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px}
+  .card{background:#0f172a;border:1px solid #1e293b;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px}
+  .card.active-day{border-color:rgba(245,158,11,.55)}
+  .kicker{font-size:11px;font-weight:800;text-transform:uppercase;color:#fbbf24}
+  .pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+  .pill{border:0;border-radius:10px;padding:6px 11px;font-size:12px;font-weight:700;cursor:pointer;background:#1e293b;color:#cbd5e1}
+  .pill.on{background:#f59e0b;color:#020617}
+  .pill.cat-on{background:#0d9488;color:#fff}
+  .day-box{background:#020617;border:1px solid #1e293b;border-radius:12px;padding:12px;font-size:12px;display:flex;flex-direction:column;gap:8px}
+  .badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:700;background:rgba(245,158,11,.15);border:1px solid rgba(245,158,11,.35);color:#fcd34d}
+  .badge-day{background:rgba(20,184,166,.18);border-color:rgba(45,212,191,.4);color:#5eead4}
+  .rate{font-size:12px;font-weight:800;color:#6ee7b7;background:rgba(16,185,129,.15);border:1px solid rgba(16,185,129,.3);padding:3px 8px;border-radius:8px;white-space:nowrap}
+  .meta{background:#020617;border:1px solid #1e293b;border-radius:10px;padding:8px 10px;font-size:11px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:4px 10px}
+  .box-sm{background:#020617;border:1px solid #1e293b;border-radius:10px;padding:9px;font-size:11px}
+  .box-sm h4{margin:0 0 4px;font-size:11px}
+  .box-sm ul{margin:0;padding-left:15px;color:#cbd5e1}
+  .rec{background:rgba(19,78,74,.35);border:1px solid rgba(20,184,166,.3);border-radius:10px;padding:8px 10px;font-size:12px;color:#ccfbf1}
+  .warn{background:rgba(76,5,25,.45);border:1px solid rgba(244,63,94,.3);border-radius:10px;padding:7px 10px;font-size:11px;color:#fecdd3}
+  .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding-top:8px;border-top:1px solid #1e293b;margin-top:auto}
+  table{width:100%;border-collapse:collapse;font-size:12px}
+  th,td{padding:7px 8px;border-bottom:1px solid #1e293b;text-align:left}
+  th{color:#94a3b8}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="wrap hrow">
+    <div class="brand">
+      <div class="iconbox">🍺</div>
+      <div>
+        <h1>Boys Beer &amp; Chill Guide • 27 Dec – 1 Jan</h1>
+        <p class="sub">2 Friends • Beachfront, Craft Breweries, MRP Shops &amp; Veg Chakna Menu</p>
+      </div>
+    </div>
+    <button class="btn btn-wa" id="shareBtn" type="button">Share Dost Ko (WhatsApp)</button>
+  </div>
+</header>
+
+<main>
+  <section class="alert">
+    <h2>⚠ Zaroori Ground Rules (Bheemili &amp; Vizag Police)</h2>
+    <div>
+      • <strong>No Open Beach Drinking:</strong> Khule samandar kinare bottle kholna patrolling ki wajah se risky hai — bar me piyo ya room le jao.<br/>
+      • <strong>Zero Drink &amp; Drive:</strong> Ola / Uber / Auto hi use karein. • <strong>Veg Food:</strong> Har jagah best Veg Chakna alag se diya hai.<br/>
+      • <strong>Closed Alert:</strong> <em>Viragoo Pub</em> abhi <strong>Temporarily Closed</strong> hai, aur <em>Bzag</em> / <em>Reboot Fine Dine</em> me beer nahi milti.
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec-title">✨ Hamari Seedhi Recommendation</h2>
+    <div class="grid-2" id="topPicks"></div>
+  </section>
+
+  <section class="card">
+    <h2 class="sec-title" style="margin:0">📅 Trip Ke Saath Synced 6-Day Schedule</h2>
+    <div class="pills" id="dayPills"></div>
+    <div class="day-box" id="dayDetail"></div>
+  </section>
+
+  <section>
+    <div class="hrow" style="margin-bottom:10px">
+      <h2 class="sec-title" style="margin:0">📍 Verified Bars, Breweries &amp; Wine Shops</h2>
+      <div class="pills" style="margin:0" id="catPills"></div>
+    </div>
+    <div class="grid-2" id="venueGrid"></div>
+  </section>
+
+  <section class="card">
+    <h2 class="sec-title" style="margin:0">₹ Andhra Pradesh Beer Retail MRP Benchmark</h2>
+    <div style="overflow-x:auto">
+      <table>
+        <thead><tr><th>Brand</th><th>Pack Size</th><th>Approx AP MRP Range</th></tr></thead>
+        <tbody id="mrpBody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script>
+const DATA = {"CHILL_TOP_PICKS":[{"scenario":"Aaj Bheemili me Sabse Sasta","winner":"Bheemili WINE SHOP (280 m) / Mohan Wines + Veg Chakna Pack","why":"Retail MRP (₹130–220/bottle) par thandi beer + Sri Vennela ya Bzag se Paneer Chilli/Crispy Corn pack karwake room me chill karein (₹500–700 me kaam, zero police risk)."},{"scenario":"Asli Beachfront + Reasonable Rate","winner":"Shore Front Bar and Kitchen (Rushikonda Beach)","why":"Pure beach par sabse kam rate (KF Strong / Simba ~₹300–350 purane reviews me; ~₹1,200 for 2) + Crispy Corn / Paneer Chilli. Bas jeans/trousers pehan kar jayein (shorts mana)."},{"scenario":"Best Craft Beer + Best Veg Food","winner":"Ironhill Visakhapatnam (Siripuram) / MYZ-UNO (VIP Rd)","why":"Fresh tap beers (Rolling Cider, Brew Shrew Wheat, Liquid Gold ~₹250–350+ tax) + Corn Cheese Cigar Roll (~₹269), Sufiyana Paneer Tikka, Volcano Cheese Nachos."},{"scenario":"31 Dec NYE (Zero Traffic Jam)","winner":"Liquor Lounge Pickup + 2BHK Flat Party / SOMAA Yendada","why":"31 Dec raat 8 PM Beach Road band ho sakta hai — Liquor Lounge (Sagar Nagar, 3 km) se 10 PM se pehle chilled stock + Zomato veg starters, ya Yendada side SOMAA (12:30 AM tak)."}],"AP_BEER_MRP":[{"brand":"Kingfisher Premium Lager","size":"650 ml Bottle / 500 ml Can / 330 ml Pint","mrpRange":"₹135–150 / ₹115–120 / ₹80"},{"brand":"Kingfisher Strong / Storm","size":"650 ml Bottle","mrpRange":"₹150–180"},{"brand":"Kingfisher Ultra / Ultra Max","size":"650 ml Bottle","mrpRange":"₹160–210"},{"brand":"Budweiser / Budweiser Magnum","size":"650 ml Bottle / 500 ml Can / 330 ml Pint","mrpRange":"₹160–220 / ₹140–160 / ₹90–100"},{"brand":"Tuborg Strong / Green","size":"650 ml Bottle / 330 ml Pint","mrpRange":"₹130–150 / ₹70–80"},{"brand":"Carlsberg Elephant / Smooth","size":"650 ml Bottle","mrpRange":"₹190–260"}],"CHILL_VENUES":[{"id":"bheemili-wine-shop","name":"WINE SHOP (Novotel ke Bilkul Paas)","category":"wineshop","badge":"Day 1 #1 Sasta Pick • Walkable","area":"Bheemunipatnam Beach Rd (VFR3+66)","distanceFromBheemili":"280 m (4 min walk)","distanceFrom2Bhk":"22 km (Bheemili din me use karein)","rating":"4.3★ (7)","timings":"Open now (Retail AP Wine Shop)","mapUrl":"https://www.google.com/maps/search/?api=1&query=17.8905345,83.4530969","beerPriceRange":"AP Govt MRP: ~₹130–220 (650 ml)","costForTwo":"₹450–700 (2–3 beers + bahar ka veg chakna)","beerMenu":["Retail shelf beers (availability counter par): Kingfisher, Budweiser, Tuborg","100 Pipers / Ballantine’s jaise scotch brands bhi review me mentioned"],"vegFoodMenu":["Shop par khana nahi hai — paas me Sri Vennela (~300 m) ya Bzag (1.6 km) se pack karwayein","Veg starters suggestion: Crispy Corn, Paneer Chilli, Gobi Manchurian, salted peanuts"],"recommendedOrder":"Novotel gate se 28 m north -> Book4ad ke paas Left 260 m chalkar beer lein + Sri Vennela se Paneer/Gobi starter pack kara kar room me chill karein.","caution":"Phone number listed nahi hai. Beach par open me mat peena — police patrolling rehti hai, room me le jaa kar pina safe hai.","verdict":"Aaj Bheemili me sabse sasta, fast aur bina cab jhanjhat wala option."},{"id":"mohan-wines-bheemili","name":"Mohan Wines (Wines Thota Veedhi)","category":"wineshop","badge":"Bheemili Town • Permit Room & Number","area":"Thota Veedhi, Opp. SBI ATM, Near Srinivasa Theatre, Chinna Bazar, Bheemili","distanceFromBheemili":"1.3 km (4 min auto/cab)","distanceFrom2Bhk":"22 km","rating":"3.7★ (80)","timings":"Open now","phone":"099630 22010","mapUrl":"https://www.google.com/maps/search/?api=1&query=17.8951355,83.4464012","beerPriceRange":"Bar se sasta: ~₹140–230","costForTwo":"₹500–800 (beer + snacks)","beerMenu":["Reviews me confirmed: Kingfisher Lager & Budweiser Magnum achhi quality","Budget domestic liquor & retail counter"],"vegFoodMenu":["Permit-room snacks limited rehte hain — Chinna Bazar / Bus Stand side se masala peanut, fry papad ya veg starter pack le lein"],"recommendedOrder":"Call 099630 22010 -> Budweiser Magnum / KF Lager cold stock confirm karke takeaway le lein.","caution":"Reviews ke hisaab se andar sitting room ki safai kamjor hai — sunder jagah nahi hai, sirf beer pickup ke liye best.","verdict":"Agar 280 m wali dukaan me desired chilled brand na mile to auto se 4 min me backup."},{"id":"water-bar-novotel","name":"Water Bar & Rooftop Bar (Novotel / The Bheemli Resort)","category":"beachfront","badge":"Beachfront Luxury • Sunset View","area":"Bheemili Beach Road (Novotel Campus)","distanceFromBheemili":"0 m (Aap yahin khade hain)","distanceFrom2Bhk":"23 km (Bheemili Day 1 hi sahi)","rating":"4.5★ (15) • Rooftop 5.0★ (3)","timings":"Open • Closes 11:00 PM","mapUrl":"https://www.google.com/maps/search/?api=1&query=17.8895572,83.4552011","beerPriceRange":"5-Star Pricing: ~₹350–600+ per pint/bottle + taxes","costForTwo":"₹1,500–2,500+ (EazyDiner/Swiggy Dineout deal ke saath sasta padega)","beerMenu":["Domestic & Imported bottled/pint beers (KF Ultra, Budweiser, Heineken, Corona)","Cocktails & poolside bar spirits"],"vegFoodMenu":["5-star Finger Food & Appetizers (~₹400–900/plate)","Veg bites, bruschetta/nachos, tandoori starters (beachfront lawn seating)"],"recommendedOrder":"EazyDiner / Swiggy Dineout par 20%–50% OFF coupon check karke sunset par sirf 1–2 chilled beers + 1 shared starter enjoy karein.","caution":"Sasta bilkul nahi hai — poori raat peene par bill kaafi upar jayega.","verdict":"Aaj Bheemili me bina cab liye sunder beachfront sunset peena hai to ekmatra luxury spot."},{"id":"highway-bar-bheemili","name":"HIGHWAY Restaurant & BAR","category":"budget","badge":"Sasta Rooftop • Inland Backup","area":"Bheemili – Thagarapuvalasa Rd, Chittivalasa","distanceFromBheemili":"5.6 km (12 min inland)","distanceFrom2Bhk":"25 km","rating":"4.8★ (106)","timings":"Open now","phone":"080080 23284","mapUrl":"https://www.google.com/maps/search/?api=1&query=17.9275904,83.430372","beerPriceRange":"Budget Bar: ~₹220–380","costForTwo":"₹900–1,400 approx.","beerMenu":["Standard domestic beers & hard liquor bar"],"vegFoodMenu":["Multi-cuisine dhaba/rooftop starters (Paneer, Manchurian, Crispy Veg)","Reviews me \"budget friendly\" aur rooftop view ki tareef"],"recommendedOrder":"Phone 080080 23284 karke rooftop table khuli hai ya nahi confirm karein.","caution":"Beachfront nahi hai aur Beach Rd se 5.6 km andar highway side padta hai; 6 months pehle ek 1★ food-price complaint review bhi mila.","verdict":"Sirf tab jayein jab Bheemili side hi sasta rooftop baithne ka man ho."},{"id":"shore-front-rushikonda","name":"Shore Front Bar and Kitchen","category":"beachfront","badge":"#1 Reasonable Beachfront Bar","area":"Rushikonda Beach (beach, 530045)","distanceFromBheemili":"16.5 km (27 min Beach Rd)","distanceFrom2Bhk":"7.1 km (15 min via Beach Rd)","rating":"3.8★ (42)","timings":"Open • Closes 9:30 PM","mapUrl":"https://www.google.com/maps/search/?api=1&query=17.7825557,83.3848585","beerPriceRange":"Reasonable Beach Rate: ~₹300–350 (older reviews: KF Strong / Simba)","costForTwo":"~₹1,200 approx.","beerMenu":["Kingfisher Strong, Simba & standard domestic beers (variety limited rehti hai)","Standard IMFL liquor reasonable markup par"],"vegFoodMenu":["Crispy Corn Chilli, Paneer Chilli, Honey Chilli Potatoes, Cheese Pizza","Open-air beachside atmosphere (food quality reviews mixed hain)"],"recommendedOrder":"Day 2 Rushikonda shift ya shaam sunset (16:30–18:30) me 2 KF Strong/Simba + Crispy Corn + Paneer Chilli.","caution":"1) Shorts/track pants allowed nahi (jeans/trousers pehnein). 2) 3 mahine pehle staff/food ka 1★ complaint review hai. 3) 9:30 PM band ho jata hai.","verdict":"Poore Bheemili–Rushikonda coast par ekmatra reasonable-rate direct beachfront bar!"},{"id":"liquor-lounge-sagar-nagar","name":"Liquor Lounge (Sagar Nagar Beach Rd) + Memoryz Backup","category":"wineshop","badge":"2BHK Flat Best Pickup (3 km)","area":"Beach Rd, beside Bay Leaf Resort, Sagar Nagar","distanceFromBheemili":"20 km","distanceFrom2Bhk":"3.0 km (7 min via Beach Rd)","rating":"4.2★ (10) • Memoryz 4.7★ (155)","timings":"Open • Closes 10:00 PM","mapUrl":"https://www.google.com/maps/search/?api=1&query=17.7616469,83.3578604","beerPriceRange":"AP Govt MRP: ~₹135–220 (650 ml)","costForTwo":"₹600–1,000 (3–4 chilled beers + Zomato Paneer Tikka/Chaat)","beerMenu":["Chilled domestic & premium bottles/cans at retail price","Better variety/stock backup: Memoryz House of Liquids (Rama Talkies Rd, 4.7★, Closes 10 PM)"],"vegFoodMenu":["2BHK me fridge + RO water hai! Zomato/Swiggy se Laddu Gopal (Chaat/Pav Bhaji), Dayaram, ya Paneer Chilli / Crispy Corn 15–20 min me ghar mangwayein"],"recommendedOrder":"28–31 Dec ko 10 PM se pehle yahan se beer utha kar 2BHK balcony/room me Zomato veg starters ke saath peena sabse sasta aur tension-free hai.","caution":"10:00 PM sharp band ho jata hai — 31 Dec ke liye afternoon/evening 6 PM tak hi stock le aayein.","verdict":"Days 2, 4 aur 31 Dec NYE ke liye sabse smart budget hack."},{"id":"ironhill-siripuram","name":"Ironhill Visakhapatnam (Microbrewery)","category":"craft","badge":"#1 Craft Beer + Best Veg Menu","area":"1st Floor, Waltair Main Rd, Above PMJ Jewellers, Siripuram","distanceFromBheemili":"26 km","distanceFrom2Bhk":"5.5 km (16 min via NH-16)","rating":"4.2★ (7,887)","timings":"12:00 PM – 11:30 PM (Daily)","phone":"089777 67676","mapUrl":"https://www.google.com/maps/search/?api=1&query=17.7263,83.3149","beerPriceRange":"Fresh Tap Craft Beer: ~₹250–350+ taxes per pint/glass","costForTwo":"₹1,500–2,000 approx.","beerMenu":["Rolling Cider (Apple cider — sabse popular), Brew Shrew (Wheat Beer)","Liquid Gold (Lager), Last Man Standing (Dark/Strong), seasonal Chili Guava brews"],"vegFoodMenu":["Corn Cheese Cigar Roll (~₹269), Sufiyana Paneer Tikka, Schezwan Babycorn","Sesame Paneer, Barbecued Pineapple Stick, Onion Rings, Veg Nacho Bhel"],"recommendedOrder":"Rolling Cider + Brew Shrew flight/pints + Corn Cheese Cigar Roll + Sufiyana Paneer Tikka (Day 3 night ya Day 5 evening).","caution":"Weekend evenings & NYE par crowded rehta hai — Zomato/EazyDiner se pehle table/offers dekh lein.","verdict":"Agar fresh brewed craft beer aur lajawab veg chakna khana hai to #1 choice!"},{"id":"myz-uno-vip","name":"MYZ - UNO Vizag (Brew Pub)","category":"craft","badge":"4.4★ Most Popular Brew Pub","area":"Central Building, 4, VIP Rd, Siripuram","distanceFromBheemili":"26 km","distanceFrom2Bhk":"5.3 km (14 min via NH-16)","rating":"4.4★ (11,924)","timings":"Open • Closes 11:30 PM","mapUrl":"https://www.google.com/maps/search/?api=1&query=17.7264817,83.3166355","beerPriceRange":"Upscale Pub / Tap Craft: ~₹280–450+","costForTwo":"₹1,400–2,300 (Swiggy Dineout / EazyDiner 10–20% OFF check karein)","beerMenu":["House-brewed tap craft beers (Wheat, Dark, Specialty brews)","Bottled beers & signature cocktails"],"vegFoodMenu":["Jalapeno Cheese Bites, Volcano Cheese Nachos, Paneer Finger Sticks / Tawa Paneer","Puttagodugula Vepudu (Andhra style Mushroom Fry), Double Deck Veg Pizza (starters ~₹300–600)"],"recommendedOrder":"Craft Beer mug + Volcano Cheese Nachos + Puttagodugula Vepudu (local Andhra spicy mushroom!) — Swiggy Dineout par deal laga kar jayein.","caution":"Music loud aur lively crowd rehta hai; Ironhill ke bilkul paas VIP Rd par hi hai.","verdict":"Ironhill full mile ya lively party vibe chahiye to turant backup/equal favorite."},{"id":"qubaa-beach-rd","name":"QUBAA (Beach Road Rooftop)","category":"beachfront","badge":"RK Beach Rd • Open till Midnight","area":"Dr NTR Beach Rd, near Kurupam Towers, East Point Colony","distanceFromBheemili":"25 km","distanceFrom2Bhk":"4.4 km (12 min via Beach Rd)","rating":"4.1★ (1,476)","timings":"Open • Closes 12:00 AM","mapUrl":"https://www.google.com/maps/search/?api=1&query=17.7282037,83.3399125","beerPriceRange":"Domestic Beer: ~₹250–400+","costForTwo":"₹1,500–2,500 approx.","beerMenu":["Full bar bottled beers & cocktails right on NTR Beach Road"],"vegFoodMenu":["100+ Veg items! Crispy French Fries (~₹240), Masala Corn (~₹285)","Malaysian Crispy Rolls (~₹330), Cheese Chili Toast (~₹360), Pahadi Paneer Tikka"],"recommendedOrder":"2BHK se sirf 12 min Beach Rd par hai! Masala Corn + Pahadi Paneer Tikka + domestic beer bottles.","caution":"Weekends / peak nights par cover charge ya entry fee check kar lein.","verdict":"2BHK se sabse paas wala Beach Road rooftop lounge (midnight tak open)."},{"id":"tap-sports-bar","name":"Tap The Sports Bar (Varun Inox Beach Rd)","category":"beachfront","badge":"RK Beach Promenade • Draught Beer","area":"15-3-22, Varun Inox, Block 4, Beach Rd, Maharani Peta","distanceFromBheemili":"28 km","distanceFrom2Bhk":"7.8 km (20 min via NH-16)","rating":"4.1★ (1,203)","timings":"Open • Closes 11:00 PM","mapUrl":"https://www.google.com/maps/search/?api=1&query=17.7108261,83.3157152","beerPriceRange":"Draught & Domestic Beer: ~₹250–450","costForTwo":"₹1,500–2,500 approx.","beerMenu":["Draught Beer (signature), domestic & imported pint bottles"],"vegFoodMenu":["Crispy Corn, Veg Manchurian, Paneer Tikka, French Fries"],"recommendedOrder":"Day 3 RK Beach museum walk ke baad 1–2 Draught Beers + Crispy Corn + Veg Manchurian.","caution":"31 Dec ko RK Beach Road band hone ki wajah se Tap par bilkul mat jao.","verdict":"RK Beach walk ke saath sabse easy Draught Beer & Sports Bar stop."},{"id":"somaa-yendada","name":"SOMAA, Yendada (Live Music Bar)","category":"budget","badge":"31 Dec NYE Zero-Traffic Pick • 12:30 AM","area":"Plot 16, beside HPCL Petrol Bunk, Vivekananda Nagar, Yendada","distanceFromBheemili":"19 km","distanceFrom2Bhk":"5.2 km (13 min north — NO Beach Rd traffic!)","rating":"4.1★ (2,608) • Siripuram branch 4.3★","timings":"Open • Closes 12:30 AM","mapUrl":"https://www.google.com/maps/search/?api=1&query=17.7784544,83.3543649","beerPriceRange":"Mid-Range: ~₹250–400 (domestic bottles)","costForTwo":"₹1,200–1,500 approx.","beerMenu":["Domestic bottled beers & classic bar drinks (table par live stock verify karein)"],"vegFoodMenu":["Cheese Balls (~₹335), Spinach Cheese Balls (~₹345), Veg Baked Nachos (~₹295)","Mushroom Duxelle (~₹335), Fried Mushroom Schezwan, Sandwiches (~₹215)"],"recommendedOrder":"Cheese Balls + Veg Baked Nachos + Fried Mushroom Schezwan — Yendada branch 31 Dec ko Beach Rd jam se poori tarah door hai!","caution":"Kuch Somaa outlets me beer selection limited ya family-dine focus hota hai — jaane se pehle live liquor menu pakka karein.","verdict":"Budget-to-mid veg starters aur 31 Dec ko Bina Beach Road jam ke late-night live music pick."},{"id":"the-park-shack","name":"The Park Hotel (The Shack / Aqua)","category":"beachfront","badge":"5-Star Direct Beachfront Splurge","area":"Beach Rd, Pedda Waltair","distanceFromBheemili":"26 km","distanceFrom2Bhk":"5.6 km (14 min Beach Rd)","rating":"4.2★ (9,715)","timings":"Aqua / The Shack daily evening (Tribe Nightclub Wed–Sat 8 PM+)","phone":"0891 682 5678","mapUrl":"https://www.google.com/maps/search/?api=1&query=17.7214832,83.3361575","beerPriceRange":"Luxury 5-Star: ~₹400–650+ taxes","costForTwo":"₹2,000–3,500+ approx.","beerMenu":["Chilled pints, craft bottles, sea-breeze cocktails right by the sand (The Shack)"],"vegFoodMenu":["Wood-fired Tomato & Fresh Basil Pizza (~₹700)","Assorted Cottage Cheese / Paneer Tikkas (~₹350–650+)"],"recommendedOrder":"Agar ek sham royal beachfront experience lena hai to sunset ke waqt The Shack @ The Park me 1 pint + wood-fired veg pizza.","caution":"5-star property hone se bill sabse heavy rahega; Tribe nightclub sirf Wed–Sat 8 PM open rehta hai.","verdict":"Special sunset friend splurge option — direct sand-side coastal luxury."},{"id":"moon-bar-vip","name":"Moon Bar & Kitchen (VIP Rd) + Vijaya AC Bar","category":"budget","badge":"Day 4 Evening Chill • VIP Rd","area":"4th Floor, VIP Rd, above Westside (Vijaya AC Bar: Diamond Park Rd)","distanceFromBheemili":"26 km","distanceFrom2Bhk":"5.1 km (15 min via NH-16)","rating":"4.2★ (839) • Vijaya 3.8★ (730)","timings":"Open • Closes 11:00 PM","mapUrl":"https://www.google.com/maps/search/?api=1&query=17.7288816,83.3138997","beerPriceRange":"Domestic/Draught: ~₹250–450 (Vijaya Bar local budget)","costForTwo":"₹1,100–2,200 (Swiggy Dineout / Zomato offers check karein)","beerMenu":["Domestic, imported & draught beers, cocktails","Local sasta AC backup: Vijaya Restaurant & Bar (Diamond Park Rd, Closes 11 PM)"],"vegFoodMenu":["Chilli Mint Paneer ke Tikkian (crowd favorite), Tandoori/Malai/Afghani Paneer Tikka","Crispy Corn, Chilli Paneer, Veg Platters & Bruschettas"],"recommendedOrder":"Moon Bar me Chilli Mint Paneer ke Tikkian + draught/pint beer (Swiggy Dineout deal lagayein); sasta local chahiye to Vijaya Bar.","caution":"Moon Bar reviews me specific billing quantity/ml dhyan se check karne ka note mila — menu price order se pehle dekh lein.","verdict":"VIP Rd par Ironhill/MYZ-UNO se hatkar relaxed North Indian veg starters + beer pick."}],"CHILL_DAY_PLANS":[{"dayNum":1,"dateLabel":"Day 1 • Sun 27 Dec (AAJ / Bheemili)","familySync":"Family PVR Bheemili check-in (10:00) → 15:30–18:00 Bheemili Beach & Hilltop → 18:15–19:45 Bzag dinner.","chillWindow":"Aaj 16:30–18:30 (Sunset) ya 20:00+ (Dinner ke baad PVR Room)","primaryPickTitle":"WINE SHOP (280 m) / Mohan Wines + Veg Chakna Room Chill [Best Sasta]","primaryPickDetails":"Novotel ke paas 280 m par WINE SHOP (ya 1.3 km Mohan Wines Ph: 099630 22010) se chilled Kingfisher/Budweiser MRP par lo, aur PVR Bheemili ke kamre me aaram se piyo.","chaknaIdea":"Bzag (1.6 km) ya Sri Vennela (~300 m) se Crispy Corn, Paneer Chilli, Gobi Manchurian aur salted peanuts pack karwao (Bzag me beer nahi milti!).","backupPick":"Beachfront luxury Sunset: Water Bar @ Novotel (0 m, ~₹350–600/beer, EazyDiner deal dekhein) • Highway Rooftop: 5.6 km inland.","cabSafety":"Beach par open me mat piyo (police patrolling). Paidal walk se kaam ho jayega!","venueIds":["bheemili-wine-shop","mohan-wines-bheemili","water-bar-novotel","highway-bar-bheemili"]},{"dayNum":2,"dateLabel":"Day 2 • Mon 28 Dec (Rushikonda → 2BHK Vishalakshinagar)","familySync":"09:30–11:00 Rushikonda Beach → 11:00 Vishalakshinagar 2BHK check-in → 16:00–18:30 Kailasagiri.","chillWindow":"Dopahar Rushikonda drive OR Raat 20:30+ (2BHK Check-in ke baad)","primaryPickTitle":"Shore Front Bar (Rushikonda Beach) ya Liquor Lounge 2BHK Pickup","primaryPickDetails":"Agar Rushikonda Beach stop ke aas-paas din me 1–2 cold beer leni hai to Shore Front (reasonable beachfront, jeans/pants zaroori). Raat me 2BHK se sirf 3.0 km (7 min) door Sagar Nagar Liquor Lounge se chilled beer laakar flat par piyo.","chaknaIdea":"Shore Front par Paneer Chilli + Crispy Corn; 2BHK par Zomato se Laddu Gopal Chaat / Pav Bhaji / Paneer Tikka.","backupPick":"QUBAA (Beach Rd, 4.4 km / 12 min from 2BHK, open till 12 AM).","cabSafety":"Shore Front par shorts mana hain (review note). Cab/Auto hi lena, drink & drive bilkul nahi.","venueIds":["shore-front-rushikonda","liquor-lounge-sagar-nagar","qubaa-beach-rd"]},{"dayNum":3,"dateLabel":"Day 3 • Tue 29 Dec (Zoo + RK Beach + Vasena Poli)","familySync":"09:00 Zoo → 16:00–17:45 RK Beach Sea Harrier Museum → 18:00 Vasena Poli → ~20:00 2BHK Wapas.","chillWindow":"Shaam RK Beach (17:00) OR Raat 20:15–22:45 (Main Boys Night Out!)","primaryPickTitle":"Ironhill Microbrewery (Siripuram) / MYZ-UNO (VIP Rd) + Tap Sports Bar","primaryPickDetails":"Family ko ~20:00 flat drop karke Ola/Uber se VIP Rd (14–16 min) niklo! Tap The Sports Bar (RK Beach) ya QUBAA (Beach Rd) par sunset pint le sakte ho, phir fresh craft beer ke liye Ironhill ya MYZ-UNO best hai.","chaknaIdea":"Ironhill: Rolling Cider + Corn Cheese Cigar Roll (~₹269) + Sufiyana Paneer Tikka • MYZ-UNO: Volcano Cheese Nachos + Puttagodugula Vepudu (Mushroom).","backupPick":"Splurge Beachfront Sunset: The Park (The Shack, 5.6 km from 2BHK).","cabSafety":"Ola/Uber sedan 2 logo ke liye easy ₹120–180 me mil jayegi (zero driving stress).","venueIds":["ironhill-siripuram","myz-uno-vip","tap-sports-bar","qubaa-beach-rd","the-park-shack"]},{"dayNum":4,"dateLabel":"Day 4 • Wed 30 Dec (Simhachalam Morning + MVP Shopping)","familySync":"08:30–11:30 Simhachalam Darshan → Subbayya Lunch → MVP Shopping + Dayaram Dinner → ~20:15 Flat.","chillWindow":"SOBER MORNING! Sirf Raat 20:30+ (Mandir darshan ke baad)","primaryPickTitle":"Moon Bar (VIP Rd) / Vijaya AC Bar ya 2BHK Flat Relaxed Night","primaryPickDetails":"Subah mandir darshan hai isliye dopahar tak ZERO alcohol. Raat Dayaram dinner ke baad agar halka baithna ho to Moon Bar VIP Rd (5.1 km) ya Day 2 ke stocked chilled beers 2BHK flat par.","chaknaIdea":"Moon Bar: Chilli Mint Paneer ke Tikkian / Tandoori Paneer • 2BHK par: Dayaram se garam Samosa Chaat / Paneer Rolls pack!","backupPick":"QUBAA (Beach Rd, 12 AM tak khula hai).","cabSafety":"Kal 31 Dec hai — Liquor Lounge / Memoryz se kal raat ke liye stock 10 PM se pehle hi lena sahi rahega.","venueIds":["liquor-lounge-sagar-nagar","moon-bar-vip","qubaa-beach-rd"]},{"dayNum":5,"dateLabel":"Day 5 • Thu 31 Dec (Yarada + Inorbit + NEW YEAR EVE)","familySync":"Yarada Beach (No alcohol!) + Inorbit Mall → STRICTLY 19:30–20:00 se pehle Family 2BHK Return.","chillWindow":"20:15 – 00:30 (New Year’s Eve Special — Zero Beach Rd Trap!)","primaryPickTitle":"2BHK Flat NYE Beer + Veg Party OR SOMAA Yendada (12:30 AM)","primaryPickDetails":"31 Dec raat Beach Road police band kar deti hai (RK Beach/Tap/QUBAA mat jao!). Best plan: Din me 6 PM se pehle Liquor Lounge / Memoryz se chilled beer stock utha kar 2BHK terrace/living room me party, YA 5.2 km door Yendada side SOMAA (no Beach Rd traffic) me 12:30 AM tak live music!","chaknaIdea":"2BHK: Inorbit / Zomato se Paneer Tikka Pizza + Chaat + Crispy Corn • SOMAA Yendada: Cheese Balls + Veg Baked Nachos + Fried Mushroom Schezwan.","backupPick":"Ironhill / MYZ-UNO (Siripuram — sirf tab jab pehle table book ho aur cab availability clear ho).","cabSafety":"Yarada beach steep ghat & family day hai — wahan ZERO drinks. Raat me Beach Rd side mat fasna!","venueIds":["liquor-lounge-sagar-nagar","somaa-yendada","ironhill-siripuram","myz-uno-vip"]},{"dayNum":6,"dateLabel":"Day 6 • Fri 1 Jan (10:00 Checkout • 21:00 Train 18518)","familySync":"10:00 Checkout → Samaan Main Branch/Cab → Lunch + Kids Rest → 19:15–19:30 Ertiga via NH-16 → 21:00 Train.","chillWindow":"LIGHT / SOBER TRAVEL DAY (Zero Evening Alcohol)","primaryPickTitle":"Checkout & Train Day — Shaam Ko Clear Rahein","primaryPickDetails":"1 Jan ko checkout aur 21:00 Bilaspur train boarding hai (Visakha Utsav traffic bhi rahega). Zyada man ho to sirf afternoon 13:00–14:30 me 1 chilled beer, par 16:00 ke baad bilkul sober rahein taaki station transfer & kids/luggage smooth rahe.","chaknaIdea":"Main family lunch (Subbayya / North Indian) par bhar-pet khana aur paani.","backupPick":"Sirf afternoon QUBAA/VIP Rd quick pint agar time allow kare — Beach Rd avoiding rule yaad rakhein.","cabSafety":"19:15–19:30 Ertiga NH-16 inland route se niklegi — time se 30 min pehle ready rahein!","venueIds":["qubaa-beach-rd","ironhill-siripuram"]}]};
+let selectedDay = 1;
+let selectedCat = 'all';
+const esc = (s) => String(s ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+
+document.getElementById('topPicks').innerHTML = DATA.CHILL_TOP_PICKS.map((p) => `
+  <div class="card">
+    <div class="kicker">${esc(p.scenario)}</div>
+    <div style="font-size:14px;font-weight:800;color:#fff">${esc(p.winner)}</div>
+    <div style="font-size:12px;color:#cbd5e1">${esc(p.why)}</div>
+  </div>
+`).join('');
+
+document.getElementById('mrpBody').innerHTML = DATA.AP_BEER_MRP.map((r) => `
+  <tr>
+    <td style="font-weight:700;color:#fff">${esc(r.brand)}</td>
+    <td style="color:#cbd5e1">${esc(r.size)}</td>
+    <td style="font-weight:700;color:#6ee7b7">${esc(r.mrpRange)}</td>
+  </tr>
+`).join('');
+
+function renderDays() {
+  document.getElementById('dayPills').innerHTML = DATA.CHILL_DAY_PLANS.map((d) => `
+    <button type="button" class="pill ${d.dayNum === selectedDay ? 'on' : ''}" data-day="${d.dayNum}">
+      Day ${d.dayNum} (${d.dayNum === 1 ? 'Aaj 27' : (26 + d.dayNum <= 31 ? 26 + d.dayNum : 1)} ${d.dayNum === 6 ? 'Jan' : 'Dec'})
+    </button>
+  `).join('');
+  document.querySelectorAll('#dayPills button').forEach((b) => {
+    b.onclick = () => { selectedDay = Number(b.dataset.day); renderDays(); renderVenues(); };
+  });
+
+  const d = DATA.CHILL_DAY_PLANS.find((x) => x.dayNum === selectedDay) || DATA.CHILL_DAY_PLANS[0];
+  document.getElementById('dayDetail').innerHTML = `
+    <div class="hrow">
+      <strong style="font-size:14px;color:#fcd34d">${esc(d.dateLabel)}</strong>
+      <span class="badge badge-day">Window: ${esc(d.chillWindow)}</span>
+    </div>
+    <div style="color:#cbd5e1"><strong style="color:#fff">Family Schedule:</strong> ${esc(d.familySync)}</div>
+    <div class="alert" style="margin:0;padding:10px">
+      <strong style="color:#fcd34d">Best Plan: ${esc(d.primaryPickTitle)}</strong><br/>
+      ${esc(d.primaryPickDetails)}
+    </div>
+    <div class="grid-2">
+      <div class="box-sm" style="border-color:rgba(16,185,129,.3);background:rgba(6,78,59,.25)">
+        <h4 style="color:#6ee7b7">🥗 Veg Chakna / Khana</h4>
+        <div>${esc(d.chaknaIdea)}</div>
+      </div>
+      <div class="box-sm">
+        <div><strong style="color:#7dd3fc">Backup:</strong> ${esc(d.backupPick)}</div>
+        <div style="margin-top:4px"><strong style="color:#fda4af">Cab / Safety:</strong> ${esc(d.cabSafety)}</div>
+      </div>
+    </div>
+  `;
+}
+
+function renderCats() {
+  const tabs = [
+    ['all', 'All (' + DATA.CHILL_VENUES.length + ')'],
+    ['beachfront', 'Beachfront'],
+    ['craft', 'Craft Beer'],
+    ['wineshop', 'Wine Shops'],
+    ['budget', 'Budget / NYE'],
+  ];
+  document.getElementById('catPills').innerHTML = tabs.map(([k, l]) => `
+    <button type="button" class="pill ${selectedCat === k ? 'cat-on' : ''}" data-cat="${k}">${esc(l)}</button>
+  `).join('');
+  document.querySelectorAll('#catPills button').forEach((b) => {
+    b.onclick = () => { selectedCat = b.dataset.cat; renderCats(); renderVenues(); };
+  });
+}
+
+function renderVenues() {
+  const d = DATA.CHILL_DAY_PLANS.find((x) => x.dayNum === selectedDay) || DATA.CHILL_DAY_PLANS[0];
+  const list = selectedCat === 'all' ? DATA.CHILL_VENUES : DATA.CHILL_VENUES.filter((v) => v.category === selectedCat);
+  document.getElementById('venueGrid').innerHTML = list.map((v) => {
+    const fit = d.venueIds.includes(v.id);
+    return `
+      <article class="card ${fit ? 'active-day' : ''}">
+        <div class="hrow" style="align-items:flex-start">
+          <div style="flex:1;min-width:190px">
+            <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:5px">
+              <span class="badge">${esc(v.badge)}</span>
+              ${fit ? '<span class="badge badge-day">Day ' + selectedDay + ' Fit</span>' : ''}
+            </div>
+            <div style="font-size:15px;font-weight:800;color:#fff">${esc(v.name)}</div>
+            <div style="font-size:11px;color:#94a3b8">${esc(v.area)}</div>
+          </div>
+          <span class="rate">${esc(v.rating)}</span>
+        </div>
+
+        <div class="meta">
+          <div><span style="color:#94a3b8">Novotel Bheemili se:</span> <strong>${esc(v.distanceFromBheemili)}</strong></div>
+          <div><span style="color:#94a3b8">2BHK Stay Inn se:</span> <strong>${esc(v.distanceFrom2Bhk)}</strong></div>
+          <div style="grid-column:1/-1;color:#fde68a"><strong>Timings:</strong> ${esc(v.timings)}</div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:6px;font-size:11px">
+          <span style="background:#1e293b;padding:4px 8px;border-radius:8px;color:#fcd34d;font-weight:700">${esc(v.beerPriceRange)}</span>
+          <span style="background:#1e293b;padding:4px 8px;border-radius:8px;color:#e2e8f0">2 Log Avg: <strong>${esc(v.costForTwo)}</strong></span>
+        </div>
+
+        <div class="grid-2">
+          <div class="box-sm">
+            <h4 style="color:#fcd34d">🍺 Beer &amp; Drinks Menu</h4>
+            <ul>${v.beerMenu.map((m) => '<li>' + esc(m) + '</li>').join('')}</ul>
+          </div>
+          <div class="box-sm">
+            <h4 style="color:#6ee7b7">🥗 Best Veg Chakna &amp; Food</h4>
+            <ul>${v.vegFoodMenu.map((m) => '<li>' + esc(m) + '</li>').join('')}</ul>
+          </div>
+        </div>
+
+        <div class="rec"><strong>Kya Order Karein:</strong> ${esc(v.recommendedOrder)}</div>
+        ${v.caution ? '<div class="warn"><strong>⚠ Dhyan Dein:</strong> ' + esc(v.caution) + '</div>' : ''}
+
+        <div class="foot">
+          <span style="font-size:11px;color:#94a3b8;font-style:italic;flex:1;min-width:150px">${esc(v.verdict)}</span>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            ${v.phone ? '<a class="btn btn-tel" href="tel:' + esc(v.phone.replace(/[^\d+]/g, '')) + '">📞 ' + esc(v.phone) + '</a>' : ''}
+            <a class="btn btn-map" href="${esc(v.mapUrl)}" target="_blank" rel="noopener noreferrer">📍 Maps</a>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join('');
+}
+
+document.getElementById('shareBtn').onclick = () => {
+  const linkLine = location.protocol.startsWith('http') ? ['Link: ' + location.href, ''] : [];
+  const txt = [
+    '*Vizag 2-Dost Beer & Chill Guide (27 Dec – 1 Jan)*',
+    ...linkLine,
+    '• Aaj Bheemili Sasta: WINE SHOP (280 m) / Mohan Wines (099630 22010) + Bzag/Vennela veg chakna',
+    '• Reasonable Beachfront: Shore Front Bar (Rushikonda Beach, ~₹300–350 beer, no shorts)',
+    '• Best Craft Beer + Veg Food: Ironhill (Siripuram) / MYZ-UNO (VIP Rd)',
+    '• 31 Dec NYE Zero Jam: Liquor Lounge Sagar Nagar pickup + 2BHK party / SOMAA Yendada',
+  ].join('\n');
+  window.open('https://wa.me/?text=' + encodeURIComponent(txt), '_blank', 'noopener,noreferrer');
+};
+
+renderDays();
+renderCats();
+renderVenues();
+</script>
+</body>
+</html>
